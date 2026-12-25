@@ -1,7 +1,7 @@
 #!name=芒果TV去广告
 #!desc=移除开屏广告、信息流广告、播放页广告，精简我的页面。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], RuCu6[https://github.com/RuCu6]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Mango_TV.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md], RuCu6[https://github.com/RuCu6]
+#!icon=https://hub.kelee.one/icons/app/Mango_TV.png
 #!openUrl=https://apps.apple.com/app/id629774477
 #!category=zwjtano
 #!loon_version=3.5.1(998)

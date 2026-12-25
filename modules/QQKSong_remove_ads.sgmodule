@@ -1,7 +1,7 @@
 #!name=全民K歌去广告
 #!desc=移除开屏广告、歌房页面弹窗广告、消息页广告和我的页面广告。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/QQKSong.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!icon=https://hub.kelee.one/icons/app/QQKSong.png
 #!openUrl=https://apps.apple.com/app/id910513149
 #!category=zwjtano
 #!loon_version=3.5.1(998)

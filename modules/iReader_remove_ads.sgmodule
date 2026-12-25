@@ -1,7 +1,7 @@
 #!name=掌阅去广告
 #!desc=移除开屏广告、悬浮广告、弹窗广告、朗读音色广告及我的页面广告，移除各页面的横幅轮播图。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/iReader.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!icon=https://hub.kelee.one/icons/app/iReader.png
 #!openUrl=https://apps.apple.com/app/id463150061
 #!category=zwjtano
 #!loon_version=3.5.1(998)
@@ -26,7 +26,7 @@ http-response-jq (?i)^https:\/\/(webboot\.zhangyue\.com|ih2\.ireader\.com)\/book
 
 (?i)^https:\/\/(webboot\.zhangyue\.com|ih2\.ireader\.com)\/zyboot\/activity\/mytab\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
-(?i)https:\/\/(webboot\.zhangyue\.com|ih2\.ireader\.com)\/zyam\/app\/app\.php\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+(?i)^https:\/\/(webboot\.zhangyue\.com|ih2\.ireader\.com)\/zyam\/app\/app\.php\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [MITM]
 hostname = %APPEND% webboot.zhangyue.com, ih2.ireader.com

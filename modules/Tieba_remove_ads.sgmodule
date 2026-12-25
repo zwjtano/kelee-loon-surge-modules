@@ -1,7 +1,7 @@
 #!name=百度贴吧去广告
 #!desc=移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], app2smile[https://github.com/app2smile]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md], app2smile[https://github.com/app2smile]
+#!icon=https://hub.kelee.one/icons/app/Tieba.png
 #!openUrl=https://apps.apple.com/app/id477927812
 #!category=zwjtano
 #!system_version=15
@@ -108,7 +108,7 @@ http-response-jq (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/sidebar\/home$ 'delpa
 (?i)^http:\/\/c\.tieba\.baidu\.com\/c\/f\/forum\/hotforum$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-ProtoBuf处理 = type=http-response, pattern=(?i)^https?:\/\/tieba(?:c)?\.baidu\.com\/c\/(f\/excellent\/personalized|f\/frs\/page|b\/ad\/adBid|f\/ad\/getFeedAd|f\/pb\/page|f\/frs\/generalTabList)\?(?:[^#?&]+&)*cmd=\d+&format=protobuf, script-path=https://kelee.one/Resource/JavaScript/Tieba/tieba-proto.js, requires-body=true, binary-body-mode=true, timeout=10, argument=per_filter_video_thread="{{{per_filter_video_thread}}}"
+ProtoBuf处理 = type=http-response, pattern=(?i)^https?:\/\/tieba(?:c)?\.baidu\.com\/c\/(f\/excellent\/personalized|f\/frs\/page|b\/ad\/adBid|f\/ad\/getFeedAd|f\/pb\/page|f\/frs\/generalTabList)\?(?:[^#?&]+&)*cmd=\d+&format=protobuf, script-path=https://hub.kelee.one/js/Tieba/tieba-proto.js, requires-body=true, binary-body-mode=true, timeout=10, argument=per_filter_video_thread="{{{per_filter_video_thread}}}"
 
 [MITM]
 hostname = %APPEND% tiebac.baidu.com, tieba.baidu.com

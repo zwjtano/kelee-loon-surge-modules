@@ -1,7 +1,7 @@
 #!name=拼多多去广告
 #!desc=移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。
-#!author=ZenmoFeiShi[https://github.com/ZenmoFeiShi], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/PinDuoDuo.png
+#!author=ZenmoFeiShi[https://github.com/ZenmoFeiShi], 可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!icon=https://hub.kelee.one/icons/app/PinDuoDuo.png
 #!openUrl=https://apps.apple.com/app/id1044283059
 #!category=zwjtano
 #!loon_version=3.5.1(998)
@@ -89,7 +89,7 @@ http-response-jq (?i)^https:\/\/api\.pinduoduo\.com\/api\/aristotle\/order_list_
 (?i)^https:\/\/api\.pinduoduo\.com\/api\/caterham\/v2\/query\/goods_detail_with_tags\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-移除扫码取件页面商品推荐及弹窗 = type=http-response, pattern=(?i)^https:\/\/m\.pinduoduo\.net\/mdkd\/package\?(?:[^#?&]+&)*from_app_scan, script-path=https://kelee.one/Resource/JavaScript/PinDuoDuo/PinDuoDuo_remove_ads.js, requires-body=true
+移除扫码取件页面商品推荐及弹窗 = type=http-response, pattern=(?i)^https:\/\/m\.pinduoduo\.net\/mdkd\/package\?(?:[^#?&]+&)*from_app_scan, script-path=https://hub.kelee.one/js/PinDuoDuo/PinDuoDuo_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% api.pinduoduo.com, m.pinduoduo.net

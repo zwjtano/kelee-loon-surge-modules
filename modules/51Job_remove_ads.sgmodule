@@ -1,7 +1,7 @@
 #!name=前程无忧去广告
 #!desc=移除开屏广告、弹窗、信息流推广、职位页面推广和各类横幅推广。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/51Job.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!icon=https://hub.kelee.one/icons/app/51Job.png
 #!openUrl=https://apps.apple.com/app/id415443644
 #!category=zwjtano
 #!loon_version=3.5.1(998)
@@ -10,6 +10,7 @@
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/cupid\.51jobapp\.com\/open\/noauth\/recommend\/job-tab-dynamic\? 'delpaths([["resultbody","adsTabFeeds"]])'
+http-response-jq # ^https:\/\/cupid\.51jobapp\.com\/open\/noauth\/recommend\/job-tab-dynamic\? '.resultbody.jobList.items |= map(select(.engineMiniEntrance | length == 0 or has("appTip") | not))'
 http-response-jq (?i)^https:\/\/cupid\.51jobapp\.com\/open\/user-task\/user\/task\/ 'delpaths([["resultbody","availableTaskList"]])'
 http-response-jq (?i)^https:\/\/cupid\.51jobapp\.com\/open\/tab\/good-job\/modules\? 'delpaths([["resultbody","bannerList"]])'
 

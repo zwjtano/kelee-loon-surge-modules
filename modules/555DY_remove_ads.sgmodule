@@ -1,7 +1,7 @@
 #!name=555电影去广告
 #!desc=移除开屏广告和各类横幅广告，支持iPadOS。
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/555DY.png
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!icon=https://hub.kelee.one/icons/app/555DY.png
 #!openUrl=https://5wuv.com
 #!category=zwjtano
 #!system=ios
